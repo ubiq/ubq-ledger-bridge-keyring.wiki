@@ -1,6 +1,6 @@
 Forked from: https://github.com/MetaMask/eth-ledger-bridge-keyring
 
-# gh-pages branch
+## gh-pages branch
 
 Published to: https://ubiq.github.io/ubq-ledger-bridge-keyring/
 
